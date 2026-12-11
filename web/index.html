@@ -151,7 +151,8 @@
   <section>
     <h2 data-lang="es">Sin intermediario, en tu servidor</h2>
     <h2 data-lang="en">No middleman, on your server</h2>
-    <pre><code>npm i @dotrino/sso-client</code></pre>
+    <pre><code>npm config set @dotrino:registry https://dotrino-deps.s3.amazonaws.com/npm/
+npm i @dotrino/sso-client</code></pre>
     <pre><code>import { verifyLogin } from '@dotrino/sso-client'
 
 // `nonce` lo generas tú y lo guardas en la sesión; `audience` eres tú.
@@ -168,7 +169,6 @@ if (v.ok) console.log('entró', v.profileId, v.claims)</code></pre>
 
   <section style="text-align:center; margin-top:32px">
     <a class="cta" href="https://github.com/imdotrino/dotrino-sso">GitHub</a>
-    <a class="cta ghost" href="https://www.npmjs.com/package/@dotrino/sso-client">npm</a>
     <a class="cta ghost" href="https://dotrino.com/">Dotrino</a>
   </section>
 
